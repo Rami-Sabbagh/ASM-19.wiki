@@ -118,7 +118,7 @@ Store the division remained of `destination` by `source` (destination %= source)
 
 #### SWIZ destination source
 
-> This instruciton took inspiration from the game [EXAPUNKS](http://www.zachtronics.com/exapunks/), give it a look, Zachtronics deserve the best.
+> This instruction took inspiration from the game [EXAPUNKS](http://www.zachtronics.com/exapunks/), give it a look, Zachtronics deserve the best.
 
 Swizzle the value of the `destination` using the value of `source` and store the result back in `destination`.
 
@@ -161,7 +161,7 @@ Logical shift right of `destination` by `source` bits (destination >>= source).
 
 #### SAR destination source
 
-Arithmetic shift right of `destination` by `source` bits (desination >>>= source).
+Arithmetic shift right of `destination` by `source` bits (destination >>>= source).
 
 ### Miscellaneous Instructions
 
@@ -175,9 +175,9 @@ Halts the machine, stops the instructions execution.
 
 Do nothing, waste the cycle.
 
-### Transfare Instructions
+### Transfer Instructions
 
-Used to transfare values between registers and memory
+Used to transfer values between registers and memory
 
 #### SET destination source
 
@@ -189,7 +189,7 @@ Get the value from the specified `address` and store it in the `destination`.
 
 ### Control Instructions
 
-The control instructions use the `T` register to determine their actions, and it's manipulated as a **signed** 16-bit interger.
+The control instructions use the `T` register to determine their actions, and it's manipulated as a **signed** 16-bit integer.
 
 > The value of `T` is clamped between `-32768` and `32767`.
 
@@ -233,7 +233,7 @@ Unconditional jump.
 
 They store values in a stack structure, in which the first value in is the last value out (FILO).
 
-When a value is added to the stack, it's stored in the memory at the address stored in regsiter `SP` (**S**tack **P**ointer register) and then `SP` is increased by 2.
+When a value is added to the stack, it's stored in the memory at the address stored in register `SP` (**S**tack **P**ointer register) and then `SP` is increased by 2.
 
 When a value is removed from the stack, the `SP` register is decreased by 2, and the value is retrieved from the address stored in `SP`.
 
